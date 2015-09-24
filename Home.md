@@ -1,15 +1,5 @@
-Welcome to the WaterFlow wiki!
+# Welcome to the WaterFlow Wiki!
 
-Stuff needed for a start of the flow:
+This repository contains the resulting codebase of a project to visualize and simulate water flowing in actual terrain. This is part of the course TSBB11 at Linköping Univerity.
 
-Pressure per area unit
-
-Amount of water to flow out
-
-Area/volume of the source
-
-Direction of flow (normal of the area?)
-
-Time dependencies
-
-(if not water material parameters)
+This Wiki will describe the implementations of all the different parts of this project and will act as a reference to understand the code with references to implementations.
