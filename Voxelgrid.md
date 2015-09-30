@@ -1,3 +1,10 @@
+##Latest structure
+
+Last committed Voxelgrid implements the suggested alternative structure mentioned below. Vector structure of pointers enable allocation of new voxels only when these voxels need be represented. This makes the memory allocated much smaller when the fill factor of the grid is low as compared to previous structure. The overhead structure on the other hand makes for larger memory demand when fill factor increases. 100% fill factor gives about 1,5 GB  larger memory allocation. Sequential read is in the millions of voxels/s. Random access about 60000 voxels/s. All tested on MacBook air. SetVoxel and GetVoxel functions implemented in class.
+
+
+##First  structure
+
 This class implements the basic structure for the voxel grid. Every voxel is represented by a struct containing the voxel's intrinsic dynamic parameters. Which these need to be is to be determined later. The structs are stored in a vector which in turn is located in the class Voxelgrid. The class Voxelgrid so far only contains functions to retrieve pointers to each voxel struct.
 
 ## Size
