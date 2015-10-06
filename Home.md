@@ -7,3 +7,9 @@ This Wiki will describe the implementations of all the different parts of this p
 We are using OpenGL with the following libraries:
 * [SDL](https://www.libsdl.org/index.php)
 * [GLM](http://glm.g-truc.net/0.9.7/index.html)
+
+
+
+Resources used for this project
+* [[Articles]]
+* [[Books]]
