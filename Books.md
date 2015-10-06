@@ -1,0 +1,1 @@
+Fluid Simulation for Computer Graphics, Robert Brindson, ISBN: 978-1-56881-326-4, A K Peters/CRC Press 2008
