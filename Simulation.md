@@ -7,4 +7,6 @@ Under this section descriptions of functionality and implementations regarding v
 
 [[Voxelgrid|Voxelgrid]]
 
+[[Solving the Navier-Stokes]]
+
 
